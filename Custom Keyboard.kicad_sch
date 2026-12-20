@@ -47165,7 +47165,7 @@
 				)
 			)
 		)
-		(property "Value" "470uF"
+		(property "Value" "470Ω"
 			(at 26.67 334.01 90)
 			(show_name no)
 			(do_not_autoplace no)
