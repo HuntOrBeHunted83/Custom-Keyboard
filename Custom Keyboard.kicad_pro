@@ -554,7 +554,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "../../../../Downloads/onelast.dsn",
-      "step": "",
+      "step": "Custom Keyboard.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
